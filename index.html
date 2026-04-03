@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio - Profissional</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob purple"></div>
+        <div class="blob cyan"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">Portfólio<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Início</a></li>
+            <li><a href="#about">Sobre</a></li>
+            <li><a href="#projects">Projetos</a></li>
+            <li><a href="#contact">Contato</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="greeting">Olá, eu sou</p>
+            <h1 class="name" style="font-size: 3.5rem;">Anderson Nataniel Mendes Ferreira</h1>
+            <h2 class="typewriter"><span class="typed-text"></span><span class="cursor">&nbsp;</span></h2>
+            <p class="description">Transformando ideias em experiências digitais inovadoras, modernas e visualmente impactantes.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary">Ver Projetos</a>
+                <a href="#contact" class="btn secondary">Fale Comigo</a>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.instagram.com/sloney8/" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="interactive-art">
+                <div class="glow-ring ring1"></div>
+                <div class="glow-ring ring2"></div>
+                <div class="glow-ring ring3"></div>
+                <i class="fas fa-code abstract-icon"></i>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2 class="section-title">Sobre Mim</h2>
+        <div class="about-content glass">
+            <p>Sou um profissional apaixonado por tecnologia e design. Com dedicação à criação de soluções digitais interativas, busco sempre o equilíbrio entre estética premium e alta performance. Minha missão é ajudar marcas e empresas a se destacarem no ambiente web utilizando as ferramentas e padrões mais modernos do mercado.</p>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2 class="section-title">Projetos Vendidos ou Feitos</h2>
+        <div class="project-grid">
+            <div class="project-card glass">
+                <div class="project-img"><i class="fas fa-chart-line fa-3x"></i></div>
+                <div class="project-info">
+                    <h3>Site de Vendas (Mixa Rápida)</h3>
+                    <p>Página de vendas de alta performance focada em conversão e com design otimizado usando as melhores práticas.</p>
+                    <a href="https://mixarapidaaa.netlify.app" target="_blank" class="btn-sm">Acessar Site</a>
+                </div>
+            </div>
+            <div class="project-card glass">
+                <div class="project-img"><i class="fas fa-globe fa-3x"></i></div>
+                <div class="project-info">
+                    <h3>Site "Slash"</h3>
+                    <p>Página web criativa hospedada no GitHub Pages, mostrando excelência na integração e desenvolvimento front-end.</p>
+                    <a href="https://andersnatanielferreira-bot.github.io/Slash/" target="_blank" class="btn-sm">Acessar Site</a>
+                </div>
+            </div>
+            <div class="project-card glass">
+                <div class="project-img"><i class="fas fa-shopping-cart fa-3x"></i></div>
+                <div class="project-info">
+                    <h3>E-commerce Gamma</h3>
+                    <p>Plataforma de vendas online de alto desempenho focada em uma excelente experiência do usuário.</p>
+                    <a href="#" class="btn-sm">Acessar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 class="section-title">Entre em Contato</h2>
+        <form class="contact-form glass" id="whatsapp-form">
+            <div class="form-group">
+                <input type="text" id="wa-name" placeholder="Seu Nome" required>
+            </div>
+            <div class="form-group">
+                <input type="email" id="wa-email" placeholder="Seu E-mail" required>
+            </div>
+            <div class="form-group">
+                <input type="tel" id="wa-phone" placeholder="Seu Telefone / WhatsApp" required>
+            </div>
+            <div class="form-group">
+                <textarea id="wa-message" placeholder="Sua Mensagem" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn primary"><i class="fab fa-whatsapp" style="font-size: 1.2rem; margin-right: 8px;"></i>Enviar no WhatsApp</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Anderson Nataniel Mendes Ferreira. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
